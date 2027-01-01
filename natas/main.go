@@ -1,4 +1,4 @@
-package main // import "vimagination.zapto.org/overthewire/natas"
+package main
 
 import (
 	"flag"

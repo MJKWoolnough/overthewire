@@ -1,4 +1,4 @@
-package main // import "vimagination.zapto.org/overthewire/bandit"
+package main
 
 import (
 	"bufio"

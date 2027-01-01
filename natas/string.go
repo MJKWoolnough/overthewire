@@ -84,12 +84,12 @@ func (c Combine) Grab(r http.Request) string {
 
 type Cut struct {
 	Grabber
-	Seperator string
+	Separator string
 	Slice     int
 }
 
 func (c Cut) Grab(r http.Request) string {
-	parts := strings.Split(c.Grabber.Grab(r), c.Seperator)
+	parts := strings.Split(c.Grabber.Grab(r), c.Separator)
 	if c.Slice >= len(parts) {
 		panic("invalid slice number")
 	}

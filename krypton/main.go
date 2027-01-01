@@ -1,4 +1,4 @@
-package main // import "vimagination.zapto.org/overthewire/krypton"
+package main
 
 import (
 	"bytes"
@@ -20,13 +20,13 @@ const (
 
 var (
 	commands = [...][]string{
-		//level 0
-		[]string{},
-		//level 1
-		[]string{
+		// level 0
+		{},
+		// level 1
+		{
 			"echo -n \"Password:\";cat /krypton/krypton1/krypton2 | tr \"[N-ZA-M]\" \"[A-Z]\" | cut -d' ' -f4;exit\n",
 		},
-		//level 2
+		// level 2
 
 	}
 	passwordBytes = []byte("Password:")

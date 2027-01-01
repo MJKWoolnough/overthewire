@@ -4,8 +4,8 @@ import (
 	"net/http"
 	"strings"
 
-	"vimagination.zapto.org/errors"
 	xmlpath "gopkg.in/xmlpath.v2"
+	"vimagination.zapto.org/errors"
 )
 
 type Prefixed struct {
